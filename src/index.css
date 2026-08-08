@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Changa:wght@300;400;500;600;700&display=swap');
+
+@font-face {
+  font-family: 'Harir';
+  src: url('/HARIR_COMPLETE_OTF_HARIR_BOLD.OTF') format('opentype');
+  font-weight: bold;
+  font-style: normal;
+}
+
+:root {
+  --font-main: 'Harir', 'Changa', sans-serif;
+  --font-secondary: 'Risala VF', var(--font-main); /* Fallback to Changa/Harir */
+  --color-bg: #ffffff;
+  --color-text-main: #1a1a1a;
+  --color-text-muted: #555555;
+  --color-surface: #f9f9f9;
+  --color-card-bg: #f8f8f8;
+  --color-primary: #000000;
+  --color-border: #e0e0e0;
+  
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 32px;
+  
+  --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--color-bg);
+  color: var(--color-text-main);
+  direction: rtl; /* Right to left for Arabic */
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+/* Typography Utilities */
+.text-center { text-align: center; }
+.text-muted { color: var(--color-text-muted); }
+.font-bold { font-weight: 700; }
+.font-medium { font-weight: 500; }
+
+/* Layout Utilities */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+.gap-2 { gap: 0.5rem; }
+.gap-4 { gap: 1rem; }
+.gap-6 { gap: 1.5rem; }
+.gap-8 { gap: 2rem; }
+.gap-12 { gap: 3rem; }
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--color-primary);
+  color: white;
+  padding: 12px 32px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.btn-secondary {
+  background-color: #f1dfca; /* light beige for top button */
+  color: #7d6b56;
+  padding: 6px 24px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: opacity 0.2s ease;
+  display: inline-block;
+}
+
+.btn-secondary:hover {
+  opacity: 0.8;
+}
+
+/* Sections */
+.section {
+  padding: 4rem 0;
+}
